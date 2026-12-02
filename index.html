@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Our Memories</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22><rect width=%2224%22 height=%2224%22 rx=%225%22 fill=%22%233f6fb5%22/><path d=%22M12 20s-6.800-4.200-8.700-8.500C2 8.400 3.900 5.200 7.100 5.200c1.900 0 3.400 1 4.900 2.700 1.500-1.700 3-2.700 4.900-2.700 3.200 0 5.100 3.200 3.800 6.300C18.800 15.800 12 20 12 20z%22 fill=%22white%22/></svg>">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Dancing+Script:wght@500;700&family=Padauk:wght@400;700&family=Noto+Serif+Myanmar:wght@300;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --plum:#1f3556; --wine:#3f6fb5; --rose:#8fb3e0; --blush:#eaf3ff; --gold:#a9c7ee; --paper:#ffffff;
-  --serif:'Cormorant Garamond',Georgia,serif; --script:'Dancing Script','Segoe Script',cursive;
+  --serif:'Cormorant Garamond','Padauk',Georgia,serif; --script:'Dancing Script','Padauk','Segoe Script',cursive;
 }
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
@@ -53,12 +53,13 @@ main{position:relative;z-index:1}
 .moment h3{font-size:1.4rem;font-weight:600}
 
 /* letters */
+/* letters */
 .letter{color:var(--plum);background-color:var(--paper);padding:1.8rem 1.8rem 1.4rem;border-radius:6px;box-shadow:0 14px 40px rgba(63,111,181,.22);
-  background-image:repeating-linear-gradient(transparent 0 2.2rem,rgba(143,179,224,.3) 2.2rem 2.25rem);
-  font-family:var(--script);font-size:1.5rem;line-height:2.25rem;border-top:6px solid var(--gold);margin-bottom:2rem}
-.letter .ldate{font-size:1.15rem;color:var(--wine);font-family:var(--serif);font-style:italic;line-height:1.6;margin-bottom:.4rem}
+  font-family:'Dancing Script','Padauk',cursive;font-size:1.5rem;line-height:2.6rem;border-top:6px solid var(--gold);margin-bottom:2rem}
+.letter .ldate{font-size:1.15rem;color:var(--wine);font-family:'Cormorant Garamond','Padauk',serif;font-style:italic;line-height:1.6;margin-bottom:.4rem}
 .letter .ltitle{font-size:1.9rem;color:var(--wine);line-height:2.6rem;font-weight:700}
-.letter .lbody{white-space:pre-line;overflow:hidden}
+/* .letter .lbody{white-space:pre-line;overflow:hidden} */
+.letter .lbody{white-space:pre-line;overflow:hidden;line-height:2.6rem;background-image:repeating-linear-gradient(transparent 0 2.5rem,rgba(143,179,224,.45) 2.5rem 2.55rem,transparent 2.55rem 2.6rem)}
 .letter.closed .lbody{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical}
 .letter .more{margin-top:.6rem;background:var(--wine);color:#fff;border:0;border-radius:30px;padding:.4rem 1.3rem;font:inherit;font-size:1.15rem;cursor:pointer}
 .letter .more:hover,.letter .more:focus-visible{background:var(--plum);outline:none}
@@ -137,7 +138,7 @@ const DATES = [
 // Use \n for a new line. "date" format: YYYY-MM-DD
 const LETTERS = [
   { date: "2026-12-06", title: "Happy Birthday ဘေဘီလေး",
-    text: "မွေးနေ့မှာ ပျော်ရွှင်ပါစေ။\n\nဘေဘီ့ရဲ့ ပျော်ရွှင်မှုက အစ်မနဲ့လည်း သက်ဆိုင်နေတယ်ဆိုတော့ အစ်မ့က ပျော်အောင်ထားမယ်နော်။\nအစ်မ့ရဲ့ ဘေဘီလေး ၂၇ နှစ်တောင် ပြည့်သွားပြီတဲ့။\nလွန်ခဲ့တဲ့ ၂၃ နှစ်လောက်အထိ အစ်မ့မရှိပဲ အစ်မနဲ့ မသိခဲ့ပဲ ဖြတ်သန်းခဲ့ပေမယ့် ကျန်နေတဲ့ သက်တမ်းတစ်လျှောက်လုံး အစ်မ့က ဘေးမှာ အမြဲတမ်းရှိနေပေးမယ်နော်။\nနောက်နှစ်မွေးနေ့တွေကျရင် ဘေးမှာ ရှိနေပြီးတော့ တူတူ ဖြတ်သန်းကြမယ်။\nဘေဘီလေးကို အများကြီး ပျော်ရွှင်အောင် ထားပါ့မယ်။\nဂျစ်တီးဂျစ်ကန် နဲ့ စကားသိပ်နားမထောင်တဲ့ အစ်မ့ကို အမြဲ တစ်ချိန်လုံး စိတ်ပူနေပြီးတော့ ဂရုစိုက်ပေးလို့ ကျေးဇူး အများကြီး တင်ရပါတယ်။\nဘေဘီ စိတ်မပူရအောင်လို့ အစ်မက ဂရုစိုက်မယ်နော် ဘေဘီလေး။\nအစ်မက အများကြီး ချစ်ရပါတယ် ဘေဘီလေး။\nအများကြီးလည်း တန်ဖိုးထားတယ်ဗျ။ ဘေဘီလေး စိတ်မကောင်းရင် အစ်မလည်း နေလို့မကောင်းဘူး။\nဒီထပ်လည်း အများကြီး ပိုချစ်ပေးမယ်နော်။\nအဲ့ဒါကြောင့် ဒီနေ့မွေးနေ့ကနေ စပြီးတော့ နှစ်တွေအများကြီး အစ်မနဲ့ တူတူ ပျော်ပျော်ရွှင်ရွှင် ဖြတ်သန်းလို့ရအောင် ကျန်မာရေးလည်း ဂရုစိုက်နော်။\n အရမ်းချစ်တယ်နော် အစ်မ့ရဲ့ ကလေးလေး။ အာဘွားဗျ။",
+    text: "မွေးနေ့မှာ ပျော်ရွှင်ပါစေ။\n\n\u00A0\u00A0\u00A0\u00A0ဘေဘီ့ရဲ့ ပျော်ရွှင်မှုက အစ်မနဲ့လည်း သက်ဆိုင်နေတယ်ဆိုတော့ အစ်မ့က ပျော်အောင်ထားမယ်နော်။ အစ်မ့ရဲ့ ဘေဘီလေး ၂၇ နှစ်တောင် ပြည့်သွားပြီတဲ့။\n\u00A0\u00A0\u00A0\u00A0လွန်ခဲ့တဲ့ ၂၃ နှစ်လောက်အထိ အစ်မ့မရှိပဲ အစ်မနဲ့ မသိခဲ့ပဲ ဖြတ်သန်းခဲ့ပေမယ့် ကျန်နေတဲ့ သက်တမ်းတစ်လျှောက်လုံး အစ်မ့က ဘေးမှာ အမြဲတမ်းရှိနေပေးမယ်နော်။\nနောက်နှစ်မွေးနေ့တွေကျရင် ဘေးမှာ ရှိနေပြီးတော့ တူတူ ဖြတ်သန်းကြမယ်။ ဘေဘီလေးကို အများကြီး ပျော်ရွှင်အောင် ထားပါ့မယ်။\n\u00A0\u00A0\u00A0\u00A0ဂျစ်တီးဂျစ်ကန် နဲ့ စကားသိပ်နားမထောင်တဲ့ အစ်မ့ကို အမြဲ တစ်ချိန်လုံး စိတ်ပူနေပြီးတော့ ဂရုစိုက်ပေးလို့ ကျေးဇူး အများကြီး တင်ရပါတယ်။ဘေဘီ စိတ်မပူရအောင်လို့ အစ်မက ဂရုစိုက်မယ်နော် ဘေဘီလေး။\n\u00A0\u00A0\u00A0\u00A0အစ်မက အများကြီး ချစ်ရပါတယ် ဘေဘီလေး။အများကြီးလည်း တန်ဖိုးထားတယ်ဗျ။ ဘေဘီလေး စိတ်မကောင်းရင် အစ်မလည်း နေလို့မကောင်းဘူး။ ဒီထပ်လည်း အများကြီး ပိုချစ်ပေးမယ်နော်။\n\u00A0\u00A0\u00A0\u00A0အဲ့ဒါကြောင့် ဒီနေ့မွေးနေ့ကနေ စပြီးတော့ နှစ်တွေအများကြီး အစ်မနဲ့ တူတူ ပျော်ပျော်ရွှင်ရွှင် ဖြတ်သန်းလို့ရအောင် ကျန်မာရေးလည်း ဂရုစိုက်နော်။\n\u00A0\u00A0\u00A0\u00A0အရမ်းချစ်တယ်နော် အစ်မ့ရဲ့ ကလေးလေး။ အာဘွားဗျ။",
     sign: "ဘေဘီ့ရဲ့ အစ်မ" }
   //   ,
   // { date: "2023-05-20", title: "Our 2 months anniversary",
